@@ -279,8 +279,8 @@ sftp-config.json
 
 # Docker local files
 docker/.generated/
-docker/data/*
-docker/mysql/data/*
+docker/data
+docker/mysql/data
 docker/office/bisheng/*.gz
 
 bisheng-sync.sh
